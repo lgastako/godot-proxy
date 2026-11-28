@@ -1,0 +1,12 @@
+[package]
+name = "godot-proxy"
+version = "0.1.0"
+edition = "2021"
+description = "Stable door to the Godot AI server for the sandbox (Rust port of tools/godot-ai-proxy.py)"
+
+[dependencies]
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
